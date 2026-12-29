@@ -1,11 +1,11 @@
-# Paraşüt
+# Paraşüt .NET SDK
 
 **Paraşüt API'ı ile uğraşmadan, kolay ve hızlı çalışmanızı sağlayan .NET paketi.**
 
 [![NuGet](https://img.shields.io/nuget/v/AvvaMobile.Core.Parasut.svg)](https://www.nuget.org/packages/AvvaMobile.Core.Parasut)
 [![Downloads](https://img.shields.io/nuget/dt/AvvaMobile.Core.Parasut.svg)](https://www.nuget.org/packages/AvvaMobile.Core.Parasut)
 ![.NET](https://img.shields.io/badge/.NET-6.0%20%7C%207.0%20%7C%208.0%20%7C%2010.0-512BD4)
-[![License](https://img.shields.io/badge/license-MIT-green.svg)](https://github.com/JackMuratYilmaz/Core.Parasut/blob/master/LICENSE)
+[![License](https://img.shields.io/badge/license-MIT-green.svg)](https://github.com/JackMuratYilmaz/Parasut-.NET-SDK/blob/master/LICENSE)
 
 Geliştiricilerin Paraşüt API'larını düşük seviyede uğraşmadan kullanabilmesi için hazırlanmıştır. Kimlik doğrulama, token yönetimi, serileştirme ve hata çözümlemesi paket tarafından halledilir; siz yalnızca iş modelinizi doldurup metodu çağırırsınız.
 
@@ -197,7 +197,7 @@ if (!response.IsSuccess)
 
 ## Örnekler
 
-Aşağıdaki örneklerin tamamı, çalıştırılabilir hâlde [`AvvaMobile.Core.Parasut.Sample`](https://github.com/JackMuratYilmaz/Core.Parasut) konsol projesinde bulunur. Her metodun kendine özel parametreleri olduğu için örnekleri sırayla inceleyerek ilerlemeniz önerilir.
+Aşağıdaki örneklerin tamamı, çalıştırılabilir hâlde [`AvvaMobile.Core.Parasut.Sample`](https://github.com/JackMuratYilmaz/Parasut-.NET-SDK) konsol projesinde bulunur. Her metodun kendine özel parametreleri olduğu için örnekleri sırayla inceleyerek ilerlemeniz önerilir.
 
 Örneklerde tekrarı azaltmak için `parasut` nesnesinin ve `using` satırının bir kez tanımlandığı varsayılmıştır:
 
@@ -737,6 +737,6 @@ Desteğinize her zaman ihtiyacımız var. Geliştirme ekibine katılmak için [o
 
 ## Lisans
 
-[MIT](https://github.com/JackMuratYilmaz/Core.Parasut/blob/master/LICENSE) — Copyright (c) 2022-2026 Avva Mobile Enterprise Solutions
+[MIT](https://github.com/JackMuratYilmaz/Parasut-.NET-SDK/blob/master/LICENSE) — Copyright (c) 2022-2026 Avva Mobile Enterprise Solutions
 
 Ticari projeler dahil olmak üzere herkes ücretsiz kullanabilir, değiştirebilir ve dağıtabilir. Tek şart, telif bildirimi ile lisans metninin korunmasıdır. Yazılım "olduğu gibi" sunulur, herhangi bir garanti verilmez.

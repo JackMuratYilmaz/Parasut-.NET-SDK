@@ -10,12 +10,12 @@
 		<Title>Avva Mobile Paraşüt</Title>
 		<Authors>Avva Mobile Enterprise Solutions</Authors>
 		<Description>Paraşüt API ile kolay ve hızlı çalışmak için hazırlanmış paket.</Description>
-		<PackageProjectUrl>https://github.com/JackMuratYilmaz/Core.Parasut</PackageProjectUrl>
+		<PackageProjectUrl>https://github.com/JackMuratYilmaz/Parasut-.NET-SDK</PackageProjectUrl>
 		<PackageIcon>avvamobile.png</PackageIcon>
 		<PackageReadmeFile>README.md</PackageReadmeFile>
 		<PackageLicenseExpression>MIT</PackageLicenseExpression>
 		<Copyright>Copyright (c) 2022-2026 Avva Mobile Enterprise Solutions</Copyright>
-		<RepositoryUrl>https://github.com/JackMuratYilmaz/Core.Parasut</RepositoryUrl>
+		<RepositoryUrl>https://github.com/JackMuratYilmaz/Parasut-.NET-SDK</RepositoryUrl>
 		<RepositoryType>git</RepositoryType>
 		<PackageTags>avvamobile;parasut;</PackageTags>
 		<NeutralLanguage>tr</NeutralLanguage>
