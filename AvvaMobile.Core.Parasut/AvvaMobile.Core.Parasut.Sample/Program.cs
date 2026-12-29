@@ -1,6 +1,6 @@
 ﻿using AvvaMobile.Core.Parasut;
 
-// Bu bilgileri nereden alacağınız konusundaki bilgiler için lütfen https://github.com/JackMuratYilmaz/Core.Parasut adresini ziyaret ediniz.
+// Bu bilgileri nereden alacağınız konusundaki bilgiler için lütfen https://github.com/JackMuratYilmaz/Parasut-.NET-SDK adresini ziyaret ediniz.
 var parasut = new Parasut("USERNAME", "PASSWORD", "CLIENT ID", "CLIENT SECRET", "COMPANY ID");
 
 async Task Token()
